@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genesis Tama | Laravel Developer</title>
+<meta name="description" content="Portfolio of Genesis Tama, Laravel Developer specializing in business applications, management systems, and payment integrations.">
+<style>
+:root{
+--bg:#0f0f12;
+--card:#17171c;
+--text:#f5f5f5;
+--muted:#b8b8c2;
+--accent:#ff2d20;
+--border:#2a2a32;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Inter,Arial,sans-serif;
+background:var(--bg);
+color:var(--text);
+line-height:1.6;
+}
+.container{width:min(1100px,92%);margin:auto}
+header{
+position:sticky;top:0;
+background:rgba(15,15,18,.9);
+backdrop-filter:blur(10px);
+border-bottom:1px solid var(--border);
+}
+nav{
+display:flex;justify-content:space-between;align-items:center;
+padding:1rem 0;
+}
+.logo{font-weight:700;font-size:1.2rem}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:1.2rem;list-style:none}
+nav a{color:white;text-decoration:none}
+.hero{
+padding:100px 0;
+display:grid;
+grid-template-columns:1.3fr 1fr;
+gap:2rem;
+align-items:center;
+}
+.hero h1{
+font-size:3rem;
+line-height:1.1;
+margin-bottom:1rem;
+}
+.hero h1 span{color:var(--accent)}
+.hero p{
+color:var(--muted);
+font-size:1.1rem;
+margin-bottom:1.5rem;
+}
+.btns{display:flex;gap:1rem;flex-wrap:wrap}
+.btn{
+padding:.9rem 1.4rem;
+border-radius:10px;
+text-decoration:none;
+font-weight:600;
+}
+.primary{background:var(--accent);color:white}
+.secondary{
+border:1px solid var(--border);
+color:white;
+}
+.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:16px;
+padding:1.5rem;
+}
+section{padding:70px 0}
+h2{
+margin-bottom:1.5rem;
+font-size:2rem;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:1.2rem;
+}
+.project h3{margin-bottom:.5rem}
+.project p{color:var(--muted)}
+.stack{
+display:flex;
+flex-wrap:wrap;
+gap:.6rem;
+margin-top:1rem;
+}
+.tag{
+padding:.4rem .8rem;
+background:#202028;
+border-radius:999px;
+font-size:.9rem;
+}
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:.8rem;
+}
+.skill{
+padding:.7rem 1rem;
+background:var(--card);
+border:1px solid var(--border);
+border-radius:10px;
+}
+footer{
+padding:30px 0;
+text-align:center;
+border-top:1px solid var(--border);
+color:var(--muted);
+}
+@media(max-width:768px){
+.hero{
+grid-template-columns:1fr;
+}
+.hero h1{
+font-size:2.2rem;
+}
+nav ul{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">Genesis<span>Tama</span></div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero container">
+<div>
+<h1>Laravel Developer Building <span>Modern Business Applications</span></h1>
+<p>
+I develop scalable management systems, payment-enabled platforms, and custom web applications using Laravel, Tailwind CSS, Livewire, Alpine.js, and JavaScript.
+</p>
+<div class="btns">
+<a class="btn primary" href="#projects">View Projects</a>
+<a class="btn secondary" href="#contact">Contact Me</a>
+</div>
+</div>
+
+<div class="card">
+<h3>Current Highlight</h3>
+<p>
+School Management System currently deployed in production and actively used for academic administration and result management.
+</p>
+<br>
+<a class="btn primary" href="https://g-falconacademia.com" target="_blank">Visit Live Project</a>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2>About Me</h2>
+<div class="card">
+<p>
+Hi, I'm Genesis Tama, a Laravel Developer passionate about building practical software solutions that solve real-world problems. My experience includes management systems, event platforms, social blogging applications, recommendation systems, and payment-enabled solutions. I enjoy transforming business requirements into clean, maintainable, and scalable applications.
+</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<h2>Tech Stack</h2>
+<div class="skills">
+<div class="skill">Laravel</div>
+<div class="skill">Tailwind CSS</div>
+<div class="skill">Livewire</div>
+<div class="skill">Alpine.js</div>
+<div class="skill">JavaScript</div>
+<div class="skill">PHP</div>
+<div class="skill">MySQL</div>
+<div class="skill">REST APIs</div>
+<div class="skill">Paystack</div>
+<div class="skill">Flutterwave</div>
+<div class="skill">Git</div>
+<div class="skill">GitHub</div>
+<div class="skill">Vercel</div>
+<div class="skill">HPanel</div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2>Featured Projects</h2>
+
+<div class="grid">
+
+<div class="card project">
+<h3>School Management System</h3>
+<p>Comprehensive academic management platform featuring RBAC, result computation, broadsheets, PDF report cards, analytics, and administrative tools.</p>
+<div class="stack">
+<span class="tag">Laravel</span>
+<span class="tag">Livewire</span>
+<span class="tag">Tailwind</span>
+</div>
+</div>
+
+<div class="card project">
+<h3>Event Management System</h3>
+<p>Platform for event creation, registrations, participant tracking, and administration.</p>
+<div class="stack">
+<span class="tag">Laravel</span>
+<span class="tag">MySQL</span>
+<span class="tag">Tailwind</span>
+<span class="tag">Alpine</span>
+</div>
+</div>
+
+<div class="card project">
+<h3>Blog Platform</h3>
+<p>Full-featured blog with likes, comments, follows, notifications, and user profiles.</p>
+<div class="stack">
+<span class="tag">Laravel</span>
+<span class="tag">Livewire</span>
+</div>
+</div>
+
+<div class="card project">
+<h3>Weather-Based Clothing Recommendation App</h3>
+<p>Provides clothing suggestions based on weather conditions through API integrations.</p>
+<div class="stack">
+<span class="tag">Laravel</span>
+<span class="tag">Mysql</span>
+<span class="tag">Blade</span>
+</div>
+</div>
+
+<div class="card project">
+<h3>Payment Integration Solutions</h3>
+<p>Secure payment processing using Paystack and Flutterwave with transaction verification.</p>
+<div class="stack">
+<span class="tag">Paystack</span>
+<span class="tag">Flutterwave</span>
+</div>
+</div>
+
+<div class="card project">
+<h3>CRUD Management Application</h3>
+<p>Data management application demonstrating validation, authentication, and clean architecture.</p>
+<div class="stack">
+<span class="tag">Laravel</span>
+<span class="tag">MySQL</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2>Services</h2>
+<div class="card">
+<p>
+Custom Laravel Development • School Management Systems • Payment Gateway Integration • Admin Dashboards • API Development • SaaS Applications
+</p>
+<br>
+<p>
+Email: tamagenesis60@gmail.com<br>
+GitHub: https://github.com/GENESIS67<br>
+LinkedIn: https://www.linkedin.com/in/genesis-tama-a31a4b249/
+</p>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+© 2026 Genesis Tama. Built with HTML, CSS & JavaScript.
+</div>
+</footer>
+
+</body>
+</html>
